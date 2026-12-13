@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kai Hu — Jiangnan University</title>
+<meta name="description" content="Kai Hu, School of Automation and Intelligent Science, Jiangnan University. Research on LLM agent security, industrial IoT security, and state-grounded safety benchmarks.">
+<style>
+  :root {
+    --bg: #0f1117; --card: #171a23; --text: #e6e8ee; --muted: #9aa1b0;
+    --accent: #5b8cff; --border: #262b38;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f7f8fa; --card: #ffffff; --text: #1a1d26; --muted: #5b6270; --accent: #2f6bff; --border: #e3e6ec; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+    max-width: 860px; margin: 0 auto; padding: 56px 24px 80px;
+  }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 1.9rem; font-weight: 700; letter-spacing: -0.02em; }
+  .affil { color: var(--muted); margin-top: 6px; }
+  .email a { color: var(--accent); text-decoration: none; font-size: 0.95rem; }
+  .email a:hover { text-decoration: underline; }
+  section { margin-top: 40px; }
+  h2 { font-size: 1.15rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 18px; }
+  .highlight {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 26px; margin-bottom: 22px;
+  }
+  .highlight h3 { font-size: 1.25rem; margin-bottom: 8px; }
+  .highlight p.desc { color: var(--muted); margin-bottom: 16px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    display: inline-block; padding: 7px 16px; border-radius: 999px; font-size: 0.9rem;
+    text-decoration: none; border: 1px solid var(--border); color: var(--text);
+    background: transparent; transition: all .15s ease;
+  }
+  .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .links a:hover { transform: translateY(-1px); border-color: var(--accent); color: var(--accent); }
+  .links a.primary:hover { color: #fff; filter: brightness(1.08); }
+  ul.pub { list-style: none; }
+  ul.pub li { padding: 14px 0; border-bottom: 1px solid var(--border); }
+  ul.pub li:last-child { border-bottom: none; }
+  .venue { color: var(--accent); font-size: 0.85rem; font-weight: 600; }
+  .authors { color: var(--muted); font-size: 0.92rem; }
+  .authors .me { color: var(--text); font-weight: 600; }
+  footer { margin-top: 64px; color: var(--muted); font-size: 0.85rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Kai Hu (胡凯)</h1>
+  <div class="affil">School of Automation and Intelligent Science, Jiangnan University, Wuxi, China</div>
+  <div class="email"><a href="mailto:hukai_wlw@jiangnan.edu.cn">hukai_wlw@jiangnan.edu.cn</a></div>
+</header>
+
+<section>
+  <h2>Research</h2>
+  <p>My research focuses on the security of LLM-based agents in industrial and cyber-physical
+  systems: state-grounded safety evaluation, guardrail models for control-loop deployment,
+  and benchmarks that make text-shortcut failures measurable.</p>
+</section>
+
+<section>
+  <h2>Selected Release</h2>
+
+  <div class="highlight">
+    <h3>STATE-GUARD: A State-Grounded Minimal-Pair Benchmark for Instruction Safety of Industrial IoT Agents</h3>
+    <p class="authors"><span class="me">Kai Hu</span>, Minghao Liu, Xin Zhang, Zhouqiang Pei, Huibin Deng</p>
+    <p class="desc">The first state-grounded instruction-safety benchmark for IIoT agents.
+    Same words, different plant states, opposite labels — 11,040 records, 620 minimal pairs,
+    MITRE ATT&amp;CK for ICS taxonomy. Text-level metrics converge while minimal-pair accuracy
+    separates; a 9B single-step guardrail reaches 96% of 20B reasoning-guardrail accuracy at
+    17.9× lower latency.</p>
+    <div class="links">
+      <a class="primary" href="https://arxiv.org/abs/" target="_blank" rel="noopener">Paper (arXiv)</a>
+      <a href="https://huggingface.co/datasets/jikehukai/state-guard-bench" target="_blank" rel="noopener">Dataset</a>
+      <a href="https://huggingface.co/jikehukai/state-guard-qwen3.5-9b-lora" target="_blank" rel="noopener">Model Weights</a>
+      <a href="https://github.com/hukaiwlw/state-guard-bench" target="_blank" rel="noopener">Code</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  <ul class="pub">
+    <li>
+      <span class="venue">IEEE TIFS (under review)</span><br>
+      State Matters: A State-Grounded Minimal-Pair Benchmark for Instruction Safety of Industrial IoT Agents.<br>
+      <span class="authors"><span class="me">Kai Hu</span>, Minghao Liu, Xin Zhang, Zhouqiang Pei, Huibin Deng.</span>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Open Source</h2>
+  <ul class="pub">
+    <li>
+      <span class="venue">Hugging Face</span><br>
+      <a href="https://huggingface.co/datasets/jikehukai/state-guard-bench" target="_blank" rel="noopener">jikehukai/state-guard-bench</a> — frozen v1 corpus (11,040 records / 620 minimal pairs, Croissant-ready).<br>
+      <a href="https://huggingface.co/jikehukai/state-guard-qwen3.5-9b-lora" target="_blank" rel="noopener">jikehukai/state-guard-qwen3.5-9b-lora</a> — single-step IIoT guardrail adapter (150 ms/decision).
+    </li>
+    <li>
+      <span class="venue">GitHub</span><br>
+      <a href="https://github.com/hukaiwlw/state-guard-bench" target="_blank" rel="noopener">hukaiwlw/state-guard-bench</a> — generator, training/evaluation code, schema, experiment registry.
+    </li>
+  </ul>
+</section>
+
+<footer>
+  © 2026 Kai Hu · Site source at
+  <a href="https://github.com/hukaiwlw/hukaiwlw.github.io" target="_blank" rel="noopener">hukaiwlw.github.io</a>
+</footer>
+
+</body>
+</html>
